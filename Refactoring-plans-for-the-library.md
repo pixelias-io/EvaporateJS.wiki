@@ -2,6 +2,10 @@
 
 Both FileUpload.ts and Evaporate.ts contain too much code and do too much stuff, this is really bad as it really tanks the maintainability of the code. 
 
+### What's the goal?
+To improve the maintainability of the code and the grade in CodeClimate from C to A
+
+### How to accomplish that?
 The image below describes how I think we could isolate the code into more meaningful classes:
 
 <img width="826" alt="Screenshot 2020-08-05 at 21 12 57" src="https://user-images.githubusercontent.com/6036005/89454467-08f07f80-d761-11ea-95bf-f07f69d61539.png">
