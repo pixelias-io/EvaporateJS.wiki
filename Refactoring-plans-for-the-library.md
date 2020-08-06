@@ -6,6 +6,8 @@ The image below describes how I think we could isolate the code into more meanin
 
 <img width="826" alt="Screenshot 2020-08-05 at 21 12 57" src="https://user-images.githubusercontent.com/6036005/89454467-08f07f80-d761-11ea-95bf-f07f69d61539.png">
 
+***
+
 **Order of refactoring (Grade in Code Climate):**
 1. FileUploadCentral (Would take the Evaporate.ts from an F to D)
 2. EvaporateConfigFactory (Would probably take Evaporate.ts from D to A, and EvaporateConfigFactory would be a C)
